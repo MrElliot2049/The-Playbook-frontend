@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-tertiary-container: #b4b2b2;
+  --color-on-primary-container: #554300;
+  --color-surface-container: #efeee3;
+  --color-on-surface: #1b1c15;
+  --color-tertiary-fixed: #e5e2e1;
+  --color-secondary-container: #fc820c;
+  --color-tertiary-fixed-dim: #c8c6c5;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-fixed: #311300;
+  --color-surface-tint: #735c00;
+  --color-surface: #fbfaee;
+  --color-surface-variant: #e4e3d7;
+  --color-on-tertiary-fixed-variant: #474746;
+  --color-on-surface-variant: #4d4635;
+  --color-surface-container-highest: #e4e3d7;
+  --color-on-background: #1b1c15;
+  --color-background: #fbfaee;
+  --color-surface-dim: #dbdbcf;
+  --color-error: #ba1a1a;
+  --color-inverse-on-surface: #f2f1e5;
+  --color-primary-container: #d4af37;
+  --color-secondary-fixed: #ffdcc6;
+  --color-on-primary-fixed-variant: #574500;
+  --color-on-secondary-container: #5e2c00;
+  --color-inverse-primary: #e9c349;
+  --color-on-primary-fixed: #241a00;
+  --color-primary: #735c00;
+  --color-primary-fixed: #ffe088;
+  --color-surface-container-lowest: #ffffff;
+  --color-secondary-fixed-dim: #ffb786;
+  --color-tertiary: #5f5e5e;
+  --color-on-error-container: #93000a;
+  --color-surface-bright: #fbfaee;
+  --color-error-container: #ffdad6;
+  --color-outline: #7f7663;
+  --color-surface-container-high: #e9e9dd;
+  --color-outline-variant: #d0c5af;
+  --color-on-tertiary: #ffffff;
+  --color-surface-container-low: #f5f4e8;
+  --color-secondary: #964900;
+  --color-on-tertiary-fixed: #1c1b1b;
+  --color-inverse-surface: #303129;
+  --color-primary-fixed-dim: #e9c349;
+  --color-on-tertiary-container: #454544;
+  --color-on-error: #ffffff;
+  --color-on-primary: #ffffff;
+  --color-on-secondary-fixed-variant: #723600;
+
+  /* Fonts */
+  --font-headline: "Noto Serif";
+  --font-body: "Work Sans";
+  --font-label: "Work Sans";
+
+  /* Border Radius */
+  --radius: 0.125rem;
+  --radius-lg: 0.25rem;
+  --radius-xl: 0.5rem;
+  --radius-full: 0.75rem;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.jaali-divider {
+  background-image: radial-gradient(circle at 2px 2px, currentColor 1px, transparent 0);
+  background-size: 12px 12px;
+}
+
+.grain-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  opacity: 0.03;
+  pointer-events: none;
+}
